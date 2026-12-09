@@ -170,7 +170,7 @@ dd {
   color: var(--ink-muted);
 }
 
-@media (max-width: 1200px) {
+@container stage (max-width: 800px) {
   .drop {
     grid-template-columns: minmax(0, 1fr);
     align-items: stretch;

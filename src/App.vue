@@ -173,6 +173,7 @@ onBeforeUnmount(() => {
 
 .stage {
   grid-area: stage;
+  container: stage / inline-size;
   display: flex;
   flex-direction: column;
   gap: var(--space-6);
